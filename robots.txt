@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://towercrystal.github.io/resident-evil-4-remake-trainer/sitemap.xml
